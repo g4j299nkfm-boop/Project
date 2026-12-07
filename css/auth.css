@@ -1,0 +1,192 @@
+/* VELOR - Login and Register */
+
+/* 1. Page background */
+#main:has(> .panel input[name="password"], > .auth-wrap) {
+    width: 100%;
+    max-width: none;
+    min-height: 75vh;
+    margin: 0;
+    padding: 45px 5%;
+    background-color: #e7e9ec;
+    color: #222;
+}
+
+/* 2. Page title */
+#main:has(> .panel input[name="password"], > .auth-wrap) .page-intro {
+    max-width: 540px;
+    margin: 0 auto 20px;
+    padding: 24px;
+    text-align: center;
+    background-color: #c5c8cc;
+    border-radius: 12px;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) .eyebrow {
+    font-size: 14px;
+    font-weight: 600;
+    color: #535960;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) h1 {
+    font-size: 36px;
+    font-weight: 800;
+    margin: 8px 0 0;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) .page-intro p {
+    margin: 10px 0 0;
+    color: #535960;
+}
+
+/* 3. Login and register card */
+#main:has(> .panel input[name="password"], > .auth-wrap) > .panel {
+    width: 100%;
+    max-width: 540px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .05);
+}
+
+/* 4. Form fields */
+#main:has(> .panel input[name="password"], > .auth-wrap) .form-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) .form-grid label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) .field {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px 14px;
+    color: #222;
+    background-color: #f5f5f5;
+    border: 1px solid #c5c8cc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) .field:focus {
+    outline: 2px solid #008897;
+    outline-offset: 1px;
+}
+
+/* 5. Submit button */
+#main:has(> .panel input[name="password"], > .auth-wrap) .form-grid .button {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #222;
+    border-radius: 6px;
+    background-color: #222;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) .form-grid .button:hover {
+    background-color: #007c89;
+    border-color: #007c89;
+}
+
+/* 6. Account links and login errors */
+#main:has(> .panel input[name="password"], > .auth-wrap) > .panel > p {
+    text-align: center;
+    font-size: 14px;
+    color: #535960;
+    margin-bottom: 0;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) > .panel > p:first-child:empty {
+    display: none;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) > .panel > p:first-child:not(:empty) {
+    margin-bottom: 18px;
+    padding: 12px;
+    color: #a12828;
+    background-color: #fceaea;
+    border-radius: 6px;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) > .panel a {
+    color: #007c89;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+#main:has(> .panel input[name="password"], > .auth-wrap) > .panel a:hover {
+    text-decoration: underline;
+}
+
+/* 7. Login/Register tabs (if using the main page) */
+.auth-wrap .auth-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.auth-wrap .auth-tabs button {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #d3d6d9;
+    border-radius: 6px;
+    background-color: #f5f5f5;
+    color: #222;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.auth-wrap .auth-tabs button.active {
+    background-color: #222;
+    color: white;
+}
+
+.auth-wrap .notice {
+    padding: 12px;
+    margin-top: 18px;
+    border-left: 4px solid #008897;
+    background-color: #f1f3f4;
+    color: #535960;
+    font-size: 14px;
+}
+
+.auth-wrap .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.auth-wrap .pill {
+    padding: 8px 12px;
+    background-color: white;
+    border: 1px solid #c5c8cc;
+    border-radius: 6px;
+    color: #222;
+    cursor: pointer;
+}
+
+/* 8. Mobile */
+@media (max-width: 575px) {
+    #main:has(> .panel input[name="password"], > .auth-wrap) {
+        padding: 25px 4%;
+    }
+
+    #main:has(> .panel input[name="password"], > .auth-wrap) > .panel {
+        padding: 20px;
+    }
+
+    #main:has(> .panel input[name="password"], > .auth-wrap) h1 {
+        font-size: 30px;
+    }
+}

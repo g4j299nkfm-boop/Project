@@ -1,0 +1,452 @@
+/* VELOR - Build Your Setup
+   Gray theme for the main builder and PHP compatibility page.
+   No changes to PHP or JavaScript are required.
+*/
+
+/* 1. Page and introduction */
+#main:has(.builder-layout, form[action="compatibility.php"]) {
+    width: 100%;
+    max-width: none;
+    min-height: 70vh;
+    margin: 0;
+    padding: 35px 7%;
+    background-color: #e7e9ec;
+    color: #222;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .page-intro {
+    background-color: #c5c8cc;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 24px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .eyebrow {
+    font-size: 14px;
+    font-weight: 600;
+    color: #535960;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .page-intro h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .page-intro p {
+    max-width: 850px;
+    color: #40454b;
+    margin: 0;
+}
+
+/* 2. Builder layout */
+#main:has(.builder-layout, form[action="compatibility.php"]) .builder-layout,
+#main:has(.builder-layout, form[action="compatibility.php"]) .two-col {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 22px;
+    align-items: start;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .panel {
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    padding: 24px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .panel h3 {
+    font-size: 23px;
+    font-weight: 700;
+    margin: 8px 0 18px;
+}
+
+/* 3. Component filters */
+.builder-layout .pill-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.builder-layout .pill {
+    padding: 9px 15px;
+    background-color: white;
+    border: 1px solid #c7c9cc;
+    border-radius: 6px;
+    color: #222;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.builder-layout .pill:hover,
+.builder-layout .pill.active {
+    background-color: #222;
+    border-color: #222;
+    color: white;
+}
+
+/* 4. Available components */
+.builder-layout .component-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.builder-layout .component-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 8px;
+    padding: 18px;
+    background-color: #fff;
+    border: 1px solid #d3d6d9;
+    border-radius: 10px;
+}
+
+/* Keep the existing JavaScript filter working. */
+.builder-layout .component-card[hidden] {
+    display: none !important;
+}
+
+.builder-layout .component-card .emoji {
+    font-size: 30px;
+}
+
+.builder-layout .component-card h3 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.builder-layout .component-card p {
+    color: #535960;
+    font-size: 14px;
+    margin: 0 0 6px;
+}
+
+.builder-layout .component-card .button {
+    margin-top: auto;
+}
+
+/* 5. Shared buttons */
+#main:has(.builder-layout, form[action="compatibility.php"]) .button {
+    display: inline-block;
+    padding: 11px 15px;
+    background-color: #222;
+    color: white;
+    border: 1px solid #222;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button:hover {
+    background-color: #414141;
+    color: white;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-small {
+    font-size: 13px;
+    padding: 8px 11px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-secondary {
+    background-color: transparent;
+    color: #222;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-secondary:hover {
+    background-color: #e7e9ec;
+    color: #222;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-teal {
+    background-color: #007b8b;
+    border-color: #007b8b;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-teal:hover {
+    background-color: #006775;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-danger {
+    background-color: #fbeaea;
+    border-color: #dbb8b8;
+    color: #a22525;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .button-danger:hover {
+    background-color: #f4d3d3;
+    color: #891919;
+}
+
+/* 6. Selected parts and price summary */
+.setup-summary #setupLines {
+    margin-bottom: 12px;
+}
+
+.setup-summary .setup-line {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 0;
+    border-bottom: 1px solid #e1e2e4;
+}
+
+.setup-summary .setup-line > div {
+    min-width: 0;
+}
+
+.setup-summary .mini-visual {
+    position: relative;
+    flex: 0 0 58px;
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f5f5;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.setup-summary .mini-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: white;
+}
+
+.setup-summary .setup-line strong,
+.setup-summary .setup-line small {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+.setup-summary .setup-line strong {
+    font-size: 14px;
+}
+
+.setup-summary .setup-line small,
+#main:has(.builder-layout, form[action="compatibility.php"]) .muted {
+    font-size: 13px;
+    color: #62686e;
+}
+
+.setup-summary .slot-tag {
+    display: inline-block;
+    color: #007b8b;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.setup-summary .line-price {
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.setup-summary .compat-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-top: 6px;
+}
+
+.setup-summary .compat-chips span {
+    padding: 3px 6px;
+    border-radius: 4px;
+    background-color: #e7e9ec;
+    color: #40454b;
+    font-size: 11px;
+}
+
+.setup-summary .total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    background-color: #e7e9ec;
+    border-radius: 6px;
+    padding: 15px;
+    margin: 15px 0;
+    font-weight: 700;
+}
+
+.setup-summary .total-row span:last-child {
+    color: #007b8b;
+    font-size: 19px;
+}
+
+/* 7. Compatibility messages */
+#main:has(.builder-layout, form[action="compatibility.php"]) .notice {
+    padding: 13px;
+    margin: 12px 0;
+    background-color: #f4f5f6;
+    color: #444;
+    border-left: 4px solid #00899a;
+    border-radius: 4px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .notice-ok {
+    background-color: #e7f4ea;
+    border-left-color: #39834e;
+    color: #235a35;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .notice-bad {
+    background-color: #fbeaea;
+    border-left-color: #b34242;
+    color: #942626;
+}
+
+/* 8. Setup name and PHP form */
+#main:has(.builder-layout, form[action="compatibility.php"]) .field,
+#main:has(.builder-layout, form[action="compatibility.php"]) .select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    padding: 12px;
+    background-color: #f5f5f5;
+    border: 1px solid #c7c9cc;
+    border-radius: 6px;
+    color: #222;
+    font-size: 14px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .field:focus,
+#main:has(.builder-layout, form[action="compatibility.php"]) .select:focus {
+    outline: 2px solid #00899a;
+    outline-offset: 1px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) form label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    min-width: 0;
+    margin: 0;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) form label .field,
+#main:has(.builder-layout, form[action="compatibility.php"]) form label .select {
+    margin-top: 6px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .form-grid .full,
+#main:has(.builder-layout, form[action="compatibility.php"]) .form-grid > .button {
+    grid-column: 1 / -1;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) aside form > .button {
+    margin-top: 12px;
+    width: 100%;
+}
+
+.setup-summary .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* 9. Saved builds */
+.setup-summary .saved-setups,
+#main:has(.builder-layout, form[action="compatibility.php"]) .section {
+    margin-top: 24px;
+}
+
+.setup-summary .saved-setups h4,
+#main:has(.builder-layout, form[action="compatibility.php"]) .section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 14px;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .saved-setup-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 0;
+    border-bottom: 1px solid #dfe1e3;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .saved-setup-row strong {
+    flex: 1 1 120px;
+    overflow-wrap: anywhere;
+}
+
+#main:has(.builder-layout, form[action="compatibility.php"]) .saved-setup-row small {
+    color: #535960;
+    font-size: 12px;
+}
+
+.setup-summary .remove-button {
+    background-color: transparent;
+    border: 1px solid #dbb8b8;
+    color: #a22525;
+    border-radius: 5px;
+    padding: 5px 9px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.setup-summary .remove-button:hover {
+    background-color: #fbeaea;
+}
+
+/* 10. Responsive layout */
+@media (max-width: 991px) {
+    #main:has(.builder-layout, form[action="compatibility.php"]) {
+        padding: 24px 4%;
+    }
+
+    #main:has(.builder-layout, form[action="compatibility.php"]) .builder-layout,
+    #main:has(.builder-layout, form[action="compatibility.php"]) .two-col {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 575px) {
+    #main:has(.builder-layout, form[action="compatibility.php"]) .page-intro {
+        padding: 20px;
+    }
+
+    #main:has(.builder-layout, form[action="compatibility.php"]) .page-intro h1 {
+        font-size: 28px;
+    }
+
+    #main:has(.builder-layout, form[action="compatibility.php"]) .panel {
+        padding: 16px;
+    }
+
+    .builder-layout .component-list,
+    #main:has(.builder-layout, form[action="compatibility.php"]) .form-grid {
+        grid-template-columns: 1fr;
+    }
+}

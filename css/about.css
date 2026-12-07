@@ -1,0 +1,295 @@
+/* VELOR - About Us */
+
+/* 1. Page background */
+#main:has(.about-grid) {
+    width: 100%;
+    max-width: none;
+    min-height: 70vh;
+    margin: 0;
+    padding: 35px 7%;
+    background-color: #e7e9ec;
+    color: #222;
+}
+
+/* 2. Page introduction */
+#main:has(.about-grid) .page-intro {
+    background-color: #c5c8cc;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 24px;
+}
+
+#main:has(.about-grid) .eyebrow {
+    color: #535960;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#main:has(.about-grid) .page-intro h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+#main:has(.about-grid) .page-intro p {
+    max-width: 850px;
+    margin: 0;
+    color: #40454b;
+    line-height: 1.7;
+}
+
+/* 3. About VELOR */
+.about-grid {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    background-color: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.about-grid > div:first-child {
+    padding: 32px;
+}
+
+.about-grid h2 {
+    font-size: 30px;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.about-grid p {
+    color: #535960;
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+.about-art {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 240px;
+    font-size: clamp(48px, 6vw, 90px);
+    background-color: #282a2d;
+}
+
+/* 4. Statistics */
+#main:has(.about-grid) .stat-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 24px 0 36px;
+}
+
+#main:has(.about-grid) .stat {
+    background-color: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+}
+
+#main:has(.about-grid) .stat strong {
+    display: block;
+    font-size: 36px;
+    font-weight: 800;
+    color: #007c89;
+}
+
+#main:has(.about-grid) .stat small {
+    display: block;
+    font-size: 14px;
+    color: #535960;
+    margin-top: 5px;
+}
+
+/* 5. Contact section */
+#main:has(.about-grid) .section-head {
+    margin-bottom: 18px;
+}
+
+#main:has(.about-grid) .section-head h2 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 8px 0;
+}
+
+#main:has(.about-grid) .section-head h2::after {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 3px;
+    margin-top: 9px;
+    background-color: #00bcd4;
+}
+
+#main:has(.about-grid) .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+#main:has(.about-grid) .panel {
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    padding: 26px;
+}
+
+#main:has(.about-grid) .panel h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+#main:has(.about-grid) .contact-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+#main:has(.about-grid) .contact-list li {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 16px;
+    padding: 13px 0;
+    border-bottom: 1px solid #e7e9ec;
+    overflow-wrap: anywhere;
+}
+
+#main:has(.about-grid) .contact-list .k {
+    font-weight: 700;
+}
+
+#main:has(.about-grid) .contact-list a {
+    color: #007c89;
+    text-decoration: none;
+}
+
+#main:has(.about-grid) .contact-list a:hover {
+    text-decoration: underline;
+}
+
+#main:has(.about-grid) .notice {
+    margin-top: 18px;
+    padding: 14px;
+    background-color: #f1f3f4;
+    border-left: 4px solid #008897;
+    border-radius: 4px;
+    color: #535960;
+    font-size: 14px;
+}
+
+/* 6. Contact form */
+#contactForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+#contactForm .form-field {
+    min-width: 0;
+}
+
+#contactForm .full {
+    grid-column: 1 / -1;
+}
+
+#contactForm label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: #f5f5f5;
+    color: #222;
+    border: 1px solid #c5c8cc;
+    border-radius: 6px;
+    font: inherit;
+}
+
+#contactForm input:focus,
+#contactForm textarea:focus {
+    outline: 2px solid #008897;
+    outline-offset: 1px;
+}
+
+#contactForm textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* 7. Buttons */
+#main:has(.about-grid) .button {
+    display: inline-block;
+    background-color: #222;
+    color: white;
+    border: 1px solid #222;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color .2s;
+}
+
+#main:has(.about-grid) .button:hover {
+    background-color: #444;
+}
+
+#main:has(.about-grid) .button:focus-visible {
+    outline: 2px solid #008897;
+    outline-offset: 3px;
+}
+
+#contactForm .button {
+    width: 100%;
+}
+
+#main:has(.about-grid) .stat-row {
+    display: none;
+}
+
+.about-art {
+    background: url("../assets/images/about-tech.png") center / cover no-repeat;
+    min-height: 300px;
+    font-size: 0;
+}
+/* 8. Mobile screens */
+@media (max-width: 767px) {
+    #main:has(.about-grid) {
+        padding: 24px 4%;
+    }
+
+    #main:has(.about-grid) .page-intro {
+        padding: 24px;
+    }
+
+    #main:has(.about-grid) .page-intro h1 {
+        font-size: 30px;
+    }
+
+    .about-grid,
+    #main:has(.about-grid) .stat-row,
+    #main:has(.about-grid) .contact-grid,
+    #contactForm {
+        grid-template-columns: 1fr;
+    }
+
+    .about-grid > div:first-child,
+    #main:has(.about-grid) .panel {
+        padding: 22px;
+    }
+
+    .about-art {
+        min-height: 160px;
+    }
+}

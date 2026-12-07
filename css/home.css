@@ -1,0 +1,360 @@
+/* Home page — Gray concept */
+
+.home-page {
+    background-color: #e7e9ec;
+    color: #222222;
+    padding-top: 0 !important;
+}
+
+/* Full-width hero section */
+#main:has(.home-page) {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+    margin: 0;
+}
+
+.home-page > .container {
+    width: 100%;
+    max-width: none;
+    padding: 0;
+}
+
+.home-page .hero {
+    background: #c5c8cc url("../assets/images/home-hero-concept.png") center / cover no-repeat;
+    min-height: clamp(330px, 22vw, 440px);
+    margin: 0;
+    border-radius: 0;
+    overflow: hidden;
+}
+
+.home-page .hero-copy {
+    padding: 42px 20px 42px 7%;
+    position: relative;
+    z-index: 1;
+}
+
+.home-page .eyebrow {
+    color: #535960;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.home-page .hero h1 {
+    font-size: clamp(30px, 3vw, 54px);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1.12;
+    color: #18191b;
+    margin: 15px 0;
+}
+
+.home-page .hero h1 br {
+    display: none;
+}
+
+.home-page .hero h1 span {
+    color: #18191b;
+}
+
+.home-page .hero h1 span::before {
+    content: " ";
+}
+
+.home-page .hero p {
+    color: #40454b;
+    font-size: 18px;
+    max-width: 580px;
+    margin-bottom: 24px;
+}
+
+.home-page .hero-art img {
+    display: none;
+}
+
+.home-page .hero-actions .btn {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 11px 24px;
+}
+
+.home-page .section,
+.home-page .promo-band {
+    width: 86%;
+    max-width: 1440px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.home-page .section .section-head .eyebrow {
+    display: none;
+}
+
+.home-page .section:nth-of-type(3) h2::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background-color: #00bcd4;
+    margin-top: 8px;
+}
+
+.home-page .btn-dark {
+    background-color: #222222;
+    border-color: #222222;
+}
+
+.home-page .btn-dark:hover {
+    background-color: #40454b;
+    border-color: #40454b;
+}
+
+/* Titles and links */
+.home-page .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.home-page h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 6px 0 0;
+}
+
+.home-page .text-link {
+    color: #343a40;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.home-page .text-link:hover {
+    text-decoration: underline;
+}
+
+/* Horizontal category cards */
+.home-page .category-tile {
+    background-color: #f5f5f5;
+    color: #222222;
+    border: 1px solid #d3d6d9;
+    border-radius: 10px;
+    text-align: left;
+    padding: 12px;
+    min-height: 120px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.home-page .category-tile:hover {
+    border-color: #555b61;
+    background-color: #ffffff;
+}
+
+.home-page .category-icon {
+    flex: 0 0 44%;
+    height: 96px;
+    font-size: 0;
+    border-right: 1px solid #c5c8cc;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    mix-blend-mode: multiply;
+}
+
+.home-page [data-shop-category="CPU"] .category-icon {
+    background-image: url("../assets/products/GPU-MSI-5060-8G.webp");
+}
+
+.home-page [data-shop-category="Graphics Card"] .category-icon {
+    background-image: url("../assets/products/ACC-RD-M711MS.jpg");
+}
+
+.home-page [data-shop-category="Smartphone"] .category-icon {
+    background-image: url("../assets/products/PHN-AP-IP15-128.jpg");
+}
+
+.home-page [data-shop-category="Headset"] .category-icon {
+    background-image: url("../assets/products/AUD-RZ-BSV2X.jpg");
+}
+
+.home-page .category-tile strong {
+    font-size: 19px;
+    line-height: 1.2;
+}
+
+.home-page .category-tile small {
+    display: none;
+}
+
+/* Popular products */
+.home-page .product-card {
+    background-color: #f5f5f5;
+    border: 1px solid #d3d6d9;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+.home-page .product-visual {
+    position: relative;
+    height: 160px;
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-page .product-visual .emoji {
+    font-size: 46px;
+}
+
+.home-page .product-visual img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: #ffffff;
+    padding: 15px;
+}
+
+.home-page .product-info {
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.home-page .product-category {
+    color: #535960;
+    font-size: 13px;
+}
+
+.home-page .product-info h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-top: 8px;
+}
+
+.home-page .product-info h3 a {
+    color: #222222;
+    text-decoration: none;
+}
+
+.home-page .product-info h3 a:hover {
+    text-decoration: underline;
+}
+
+.home-page .muted {
+    color: #535960;
+    font-size: 14px;
+}
+
+.home-page .price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.home-page .price {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.home-page .add-mini {
+    background-color: #222222;
+    color: white;
+    border: 0;
+    border-radius: 6px;
+    width: 34px;
+    height: 34px;
+    font-size: 22px;
+}
+
+.home-page .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.home-page .card-actions .button {
+    background-color: #222222;
+    color: white;
+    border: 1px solid #222222;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 13px;
+}
+
+.home-page .card-actions .button-secondary {
+    background-color: transparent;
+    color: #222222;
+}
+
+.home-page .card-actions .button:hover {
+    background-color: #40454b;
+    color: #ffffff;
+}
+
+/* TechMatch banner */
+.home-page .promo-band {
+    background-color: #292b2e;
+    color: white;
+    border-radius: 12px;
+    padding: 30px;
+}
+
+.home-page .promo-band .eyebrow {
+    color: #cccccc;
+}
+
+.home-page .promo-band p {
+    margin: 10px 0 0;
+    color: #e7e9ec;
+}
+
+/* Tablet and mobile screens */
+@media (max-width: 991px) {
+    .home-page .hero {
+        background-image: none;
+    }
+
+    .home-page .hero-copy {
+        padding: 32px 7%;
+    }
+
+    .home-page .hero-art {
+        min-height: 230px;
+        background: url("../assets/images/home-hero-concept.png") right center / auto 100% no-repeat;
+    }
+
+    .home-page .section,
+    .home-page .promo-band {
+        width: 92%;
+    }
+}
+
+@media (max-width: 575px) {
+    .home-page .hero h1 {
+        font-size: 36px;
+    }
+
+    .home-page h2 {
+        font-size: 25px;
+    }
+
+    .home-page .category-icon {
+        flex-basis: 36%;
+    }
+}

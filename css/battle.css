@@ -1,0 +1,247 @@
+/* VELOR - Tech Battle
+   Styles for the JavaScript and PHP/MySQL comparison pages.
+*/
+
+/* 1. Page background */
+#main:has(.battle-selects) {
+    width: 100%;
+    max-width: none;
+    min-height: 70vh;
+    margin: 0;
+    padding: 35px 7%;
+    background-color: #e7e9ec;
+    color: #222;
+}
+
+/* 2. Page introduction */
+#main:has(.battle-selects) .page-intro {
+    background-color: #c5c8cc;
+    border-radius: 12px;
+    padding: 30px;
+    margin-bottom: 24px;
+}
+
+#main:has(.battle-selects) .eyebrow {
+    color: #535960;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#main:has(.battle-selects) .page-intro h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin: 10px 0;
+}
+
+#main:has(.battle-selects) .page-intro p {
+    color: #40454b;
+    margin-bottom: 0;
+}
+
+/* 3. Comparison panel */
+#main:has(.battle-selects) .panel {
+    background-color: #fff;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    padding: 26px;
+    min-width: 0;
+}
+
+/* 4. Product selection */
+.battle-selects {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 24px;
+}
+
+.battle-selects .form-field {
+    min-width: 0;
+}
+
+.battle-selects label {
+    display: block;
+    min-width: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.battle-selects .select {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin-top: 8px;
+    padding: 12px;
+    background-color: #f5f5f5;
+    color: #222;
+    border: 1px solid #c5c8cc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.battle-selects .select:focus {
+    border-color: #008897;
+    outline: 2px solid #bce5e8;
+    outline-offset: 1px;
+}
+
+/* 5. Comparison table */
+#main:has(.battle-selects) .table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #d3d6d9;
+    border-radius: 8px;
+}
+
+#main:has(.battle-selects) .compare-table {
+    width: 100%;
+    min-width: 620px;
+    border-collapse: collapse;
+    table-layout: fixed;
+    color: #222;
+    font-size: 15px;
+}
+
+#main:has(.battle-selects) .compare-table th,
+#main:has(.battle-selects) .compare-table td {
+    padding: 16px;
+    border-bottom: 1px solid #dce0e3;
+    border-right: 1px solid #dce0e3;
+    text-align: left;
+    vertical-align: middle;
+    overflow-wrap: anywhere;
+}
+
+#main:has(.battle-selects) .compare-table tr > :first-child {
+    width: 23%;
+    font-weight: 600;
+    background-color: #eceef0;
+}
+
+#main:has(.battle-selects) .compare-table thead th,
+#main:has(.battle-selects) .compare-table tr:first-child th {
+    background-color: #292b2e;
+    color: #fff;
+    font-weight: 700;
+}
+
+#main:has(.battle-selects) .compare-table th small {
+    display: inline-block;
+    margin-top: 6px;
+    color: #d6d8db;
+    font-weight: 400;
+    font-size: 13px;
+}
+
+#main:has(.battle-selects) .compare-table tr:nth-child(even) td {
+    background-color: #f6f7f8;
+}
+
+#main:has(.battle-selects) .compare-table tr > :last-child {
+    border-right: 0;
+}
+
+#main:has(.battle-selects) .compare-table tr:last-child > * {
+    border-bottom: 0;
+}
+
+/* 6. Price and winning specifications */
+#main:has(.battle-selects) .battle-price {
+    font-weight: 700;
+    font-size: 17px;
+}
+
+#main:has(.battle-selects) .compare-table td.winner {
+    background-color: #e3f2e7;
+    color: #216b39;
+    font-weight: 700;
+}
+
+/* 7. Comparison notes and empty state */
+#main:has(.battle-selects) .notice {
+    margin: 18px 0 0;
+    padding: 14px;
+    background-color: #f1f3f5;
+    border-left: 4px solid #008897;
+    border-radius: 4px;
+    color: #444;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#main:has(.battle-selects) #compareResult > .muted {
+    padding: 18px;
+    margin: 0;
+    border-radius: 6px;
+    background-color: #f1f3f5;
+    color: #535960;
+}
+
+/* 8. Buttons */
+#main:has(.battle-selects) .button {
+    display: inline-block;
+    padding: 12px 18px;
+    border: 1px solid #222;
+    border-radius: 6px;
+    background-color: #222;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+#main:has(.battle-selects) .button:hover {
+    background-color: #41454a;
+    border-color: #41454a;
+    color: #fff;
+}
+
+#main:has(.battle-selects) .button-secondary {
+    background-color: transparent;
+    color: #222;
+}
+
+#main:has(.battle-selects) .button-secondary:hover {
+    background-color: #222;
+    color: #fff;
+}
+
+.battle-selects > .button {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+#main:has(.battle-selects) [data-server-battle] {
+    margin-top: 18px;
+}
+
+/* 9. Mobile layout */
+@media (max-width: 767px) {
+    #main:has(.battle-selects) {
+        padding: 24px 4%;
+    }
+
+    #main:has(.battle-selects) .page-intro {
+        padding: 20px;
+    }
+
+    #main:has(.battle-selects) .page-intro h1 {
+        font-size: 28px;
+    }
+
+    #main:has(.battle-selects) .panel {
+        padding: 16px;
+    }
+
+    .battle-selects {
+        grid-template-columns: 1fr;
+    }
+
+    #main:has(.battle-selects) .compare-table th,
+    #main:has(.battle-selects) .compare-table td {
+        padding: 12px;
+    }
+}

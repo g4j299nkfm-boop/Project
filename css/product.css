@@ -1,0 +1,303 @@
+/* VELOR - Product Details */
+
+/* Page background */
+#main:has(.detail-layout) {
+    background-color: #e7e9ec;
+    max-width: none;
+    width: 100%;
+    padding: 30px 7%;
+    margin: 0 auto;
+}
+
+/* Back to shop */
+.back-link[data-route="shop"] {
+    background: none;
+    border: none;
+    color: #333;
+    padding: 8px 0;
+    font-weight: 600;
+}
+
+.back-link[data-route="shop"]:hover {
+    color: #00899a;
+}
+
+/* Product layout */
+.detail-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 32px;
+    background-color: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    padding: 28px;
+    margin: 12px 0 32px;
+}
+
+/* Product image */
+.detail-visual,
+.detail-layout + .section .product-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    overflow: hidden;
+}
+
+.detail-visual {
+    height: 420px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+}
+
+.detail-visual .emoji {
+    font-size: 70px;
+}
+
+.detail-visual img,
+.detail-layout + .section .product-visual img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: white;
+    padding: 20px;
+}
+
+/* Product information */
+.detail-layout .eyebrow,
+.detail-layout .muted {
+    color: #60646a;
+}
+
+.detail-layout h1 {
+    color: #222;
+    font-weight: 700;
+    margin: 10px 0 16px;
+}
+
+.detail-layout .muted {
+    line-height: 1.6;
+}
+
+.detail-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+    margin: 20px 0;
+}
+
+/* Quantity and action buttons */
+.detail-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+}
+
+.detail-layout .qty-stepper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.detail-layout .qty-stepper button {
+    width: 38px;
+    height: 42px;
+    border: none;
+    background-color: #f0f0f0;
+    font-size: 20px;
+}
+
+.detail-layout .qty-stepper button:hover {
+    background-color: #ddd;
+}
+
+.detail-layout .qty-stepper output {
+    min-width: 36px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.detail-actions .button,
+.detail-layout + .section .button,
+.detail-layout + .section .add-mini {
+    background-color: #222;
+    color: white;
+    padding: 10px 16px;
+    border: 1px solid #222;
+    border-radius: 6px;
+}
+
+.detail-actions .button-secondary,
+.detail-layout + .section .button-secondary {
+    background-color: white;
+    color: #222;
+}
+
+.detail-actions .button:hover,
+.detail-layout + .section .button:hover,
+.detail-layout + .section .add-mini:hover {
+    background-color: #444;
+    color: white;
+}
+
+/* Specifications */
+.detail-layout .spec-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin: 16px 0 22px;
+}
+
+.detail-layout .spec {
+    background-color: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 12px;
+    overflow-wrap: anywhere;
+}
+
+.detail-layout .spec small {
+    display: block;
+    color: #60646a;
+    margin-bottom: 4px;
+}
+
+.detail-layout .spec strong {
+    display: block;
+    color: #222;
+}
+
+.detail-layout .muted a {
+    color: #00899a;
+}
+
+/* Related products */
+.detail-layout + .section .section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.detail-layout + .section h2 {
+    font-weight: 700;
+}
+
+.detail-layout + .section .text-link {
+    border: none;
+    background: transparent;
+    color: #333;
+    font-weight: 600;
+    text-align: left;
+}
+
+.detail-layout + .section .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.detail-layout + .section .product-card {
+    display: flex;
+    flex-direction: column;
+    background-color: #f5f5f5;
+    border: 1px solid #d3d6d9;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.detail-layout + .section .product-visual {
+    height: 180px;
+}
+
+.detail-layout + .section .product-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 16px;
+}
+
+.detail-layout + .section .product-category,
+.detail-layout + .section .muted,
+.detail-layout + .section .eyebrow {
+    font-size: 13px;
+    color: #60646a;
+}
+
+.detail-layout + .section h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin: 8px 0;
+}
+
+.detail-layout + .section h3 a {
+    color: #222;
+    text-decoration: none;
+}
+
+.detail-layout + .section .price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: auto;
+    padding-top: 12px;
+}
+
+.detail-layout + .section .price {
+    color: #222;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.detail-layout + .section .card-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.detail-layout + .section .card-actions .button,
+.detail-layout + .section .add-mini {
+    font-size: 13px;
+    padding: 8px 10px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 991px) {
+    .detail-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-layout + .section .product-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575px) {
+    #main:has(.detail-layout) {
+        padding: 20px 12px;
+    }
+
+    .detail-layout {
+        padding: 16px;
+    }
+
+    .detail-visual {
+        height: 260px;
+    }
+
+    .detail-layout .spec-list,
+    .detail-layout + .section .product-grid {
+        grid-template-columns: 1fr;
+    }
+}

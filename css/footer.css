@@ -1,0 +1,160 @@
+/* VELOR Footer */
+
+.site-footer {
+    width: 100%;
+    margin-top: 64px;
+    padding: 48px 0 18px;
+    background-color: #111111;
+    color: #ffffff;
+}
+
+/* Footer layout */
+
+.site-footer .footer-grid {
+    width: 86%;
+    max-width: 1440px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr 1fr 1.35fr;
+    gap: 36px;
+    padding-bottom: 38px;
+}
+
+/* Footer logo */
+
+.site-footer .footer-brand img {
+    display: block;
+    width: 130px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 16px;
+}
+
+/* Footer paragraphs */
+
+.site-footer p {
+    color: #aab3bd;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+/* Footer columns */
+
+.site-footer nav,
+.site-footer .footer-newsletter,
+.site-footer .footer-grid > div:last-child {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 11px;
+}
+
+/* Column titles */
+
+.site-footer strong {
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/* Footer links */
+
+.site-footer nav a {
+    color: #aab3bd;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.site-footer nav a:hover {
+    color: #00bcd4;
+}
+
+/* Newsletter */
+
+.site-footer .newsletter {
+    display: flex;
+    width: 100%;
+    max-width: 330px;
+    gap: 8px;
+    margin-top: 5px;
+}
+
+.site-footer .newsletter input {
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    color: white;
+    background-color: #222222;
+    border: 1px solid #555555;
+    border-radius: 6px;
+}
+
+.site-footer .newsletter input:focus {
+    border-color: #00bcd4;
+}
+
+.site-footer .newsletter input::placeholder {
+    color: #999999;
+}
+
+/* Join button */
+
+.site-footer .newsletter .button {
+    padding: 10px 16px;
+    background-color: white;
+    color: #111111;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.site-footer .newsletter .button:hover {
+    background-color: #00bcd4;
+}
+
+/* Footer bottom */
+
+.site-footer .footer-bottom {
+    width: 86%;
+    max-width: 1440px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 18px;
+    border-top: 1px solid #444444;
+    color: #aab3bd;
+    font-size: 12px;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+    .site-footer .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+}
+
+
+
+/* Mobile */
+
+@media (max-width: 575px) {
+    .site-footer {
+        margin-top: 42px;
+        padding-top: 36px;
+    }
+
+    .site-footer .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .site-footer .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}

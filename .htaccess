@@ -1,0 +1,4 @@
+DirectoryIndex index.php
+<FilesMatch "\.(sql|txt|zip)$">
+    Require all denied
+</FilesMatch>

@@ -1,0 +1,178 @@
+/* VELOR - My Profile */
+
+/* Page layout */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) {
+    width: 100%;
+    max-width: none;
+    min-height: 70vh;
+    margin: 0;
+    padding: 40px 5%;
+    background: #e7e9ec;
+    color: #222;
+    box-sizing: border-box;
+}
+
+/* Profile title */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > h1,
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .page-intro {
+    max-width: 600px;
+    margin: 0 auto 20px;
+    padding: 25px;
+    text-align: center;
+    background: #c5c8cc;
+    border-radius: 12px;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) h1 {
+    font-size: 36px;
+    font-weight: 800;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .page-intro p {
+    color: #535960;
+    margin-bottom: 0;
+}
+
+/* Profile card */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel {
+    width: 100%;
+    max-width: 600px !important;
+    margin: 0 auto;
+    background: white;
+    border: 1px solid #d3d6d9;
+    border-radius: 12px;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+/* Form inputs */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .form-grid {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 18px;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .form-grid label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .field {
+    display: block;
+    width: 100%;
+    padding: 12px 14px;
+    margin-top: 8px;
+    border: 1px solid #c5c8cc;
+    border-radius: 6px;
+    background: #f5f5f5;
+    color: #222;
+    font: inherit;
+    box-sizing: border-box;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .field:focus {
+    outline: 2px solid #008897;
+    outline-offset: 1px;
+}
+
+/* Save and Sign out buttons */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 12px 18px;
+    min-height: 42px;
+    background: #222;
+    color: white;
+    border: 1px solid #222;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .button:hover {
+    background: #007d89;
+    border-color: #007d89;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .form-grid > .button {
+    width: 100%;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .button-secondary {
+    background: white;
+    color: #222;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .button-secondary:hover {
+    background: #e7e9ec;
+    color: #222;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .button-danger {
+    background: #fbe9e9;
+    border-color: #e2b6b6;
+    color: #a12828;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .button-danger:hover {
+    background: #a12828;
+    border-color: #a12828;
+    color: white;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) form[action="logout.php"] .button {
+    width: 100%;
+}
+
+/* My orders, My setups and Admin dashboard links */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel > p:has(a) {
+    padding: 16px 0;
+    border-top: 1px solid #e7e9ec;
+    border-bottom: 1px solid #e7e9ec;
+    line-height: 2;
+    text-align: center;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel a {
+    color: #007d89;
+    text-decoration: none;
+    font-weight: 600;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel a:hover {
+    text-decoration: underline;
+}
+
+/* Profile update message */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel > p:empty {
+    display: none;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel > p:first-child:not(:empty) {
+    background: #f1f3f4;
+    padding: 12px;
+    border-left: 4px solid #007d89;
+    border-radius: 4px;
+}
+
+/* Optional frontend demo profile */
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .mini-visual {
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    color: white;
+    background: #007d89;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .form-field.full {
+    flex-wrap: wrap;
+}
+#main:has(> .panel form[action="logout.php"], > .panel #profileForm) .notice {
+    margin-top: 16px;
+    padding: 12px;
+    background: #f1f3f4;
+    border-left: 4px solid #007d89;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+/* Mobile */
+@media (max-width: 575px) {
+    #main:has(> .panel form[action="logout.php"], > .panel #profileForm) {
+        padding: 24px 4%;
+    }
+    #main:has(> .panel form[action="logout.php"], > .panel #profileForm) > .panel {
+        padding: 20px;
+    }
+    #main:has(> .panel form[action="logout.php"], > .panel #profileForm) h1 {
+        font-size: 28px;
+    }
+}
