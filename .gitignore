@@ -1,0 +1,35 @@
+# --- Windows ---
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# --- Editors / IDEs ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS files ---
+.DS_Store
+
+# --- Logs & temp ---
+*.log
+logs/
+temp/
+tmp/
+
+# --- Local environment / secrets ---
+.env
+.env.*
+*.local.php
+
+# --- Dependencies / build output ---
+node_modules/
+vendor/
+
+# --- Backups ---
+*.bak
+*.orig
+*~
+*.sql.bak
